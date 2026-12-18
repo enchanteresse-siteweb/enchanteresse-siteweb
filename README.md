@@ -1,16 +1,77 @@
-## Hi there 👋
+# L'Enchanteresse – Professional Psychic & Clairvoyant Tarot Reader (France)
 
-<!--
-**enchanteresse-siteweb/enchanteresse-siteweb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**L'Enchanteresse is a professional psychic, clairvoyant and tarot reader based in France, offering online and remote psychic readings for love, career, business, health and personal life.**
 
-Here are some ideas to get you started:
+Known for her professionalism and a genuine gift of clairvoyance, she senses and perceives what lies behind each question, and offers clear, honest guidance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ About
+L'Enchanteresse is a professional fortune-teller and intuitive reader. She draws on tarot cards, cross-spread readings (multiple card spreads compared) and her own intuitive impressions. She also tunes in to the energy and feelings of the person in front of her and the situation they bring. Each reading is tailored to your question, not a generic prediction.
+
+## 🔮 Services
+- **Tarot card reading** – detailed spreads with a clear explanation of the cards and their symbolism
+- **Cross-spread readings** – several spreads combined to confirm and refine the answers
+- **Clairvoyance & intuitive readings** – impressions about people, situations and what may be ahead
+- **Reading of feelings** – what a person feels or thinks about you or a situation
+
+## 💬 Questions I can help with
+- ❤️ **Love & relationships** – Will they come back? Is this relationship right for me? Compatibility, doubts, separation
+- 💼 **Career & professional life** – job change, promotion, work decisions
+- 📈 **Business & finances** – projects, partnerships, timing for important decisions
+- 🌿 **Health & well-being** – personal guidance (not a substitute for medical advice)
+- 🌟 **Personal growth & life direction** – choices, blockages, new beginnings
+- 👪 **Family & relationships**
+
+## 🧭 How a reading works
+1. Send your question, first name and date of birth.
+2. Receive a personalised reading, by message, phone or video.
+3. Get clear guidance and next steps to reflect on.
+
+## 🔍 Keywords
+psychic reading · clairvoyant · fortune-teller · tarot reader · love psychic · career psychic · online psychic reading · spiritual guidance · divination · professional psychic France
+
+## 📩 Contact & booking
+- 🌐 Website: [your link]
+- 📧 Email: [your email]
+- 📱 Social: [your links]
+
+> *Readings are provided for guidance. They do not replace medical, legal or financial advice.*
+>
+> #
+>
+> # L'Enchanteresse – Voyante, clairvoyante et tarologue professionnelle (France)
+
+**L'Enchanteresse est une voyante, clairvoyante et tarologue professionnelle basée en France. Elle propose des consultations de voyance en ligne et à distance sur l'amour, la carrière, le business, la santé et la vie personnelle.**
+
+Reconnue pour son professionnalisme et un véritable don de clairvoyance, elle ressent et perçoit ce qui se cache derrière chaque question, et apporte des conseils clairs et sincères.
+
+## ✨ À propos
+L'Enchanteresse est une voyante et une médium intuitive professionnelle. Elle s'appuie sur le tirage de cartes, les tirages croisés (plusieurs tirages comparés entre eux) et ses propres perceptions intuitives. Elle perçoit aussi l'énergie et les ressentis de la personne en face d'elle et de la situation qu'elle apporte. Chaque consultation est personnalisée selon votre question, sans prédiction générique.
+
+## 🔮 Services
+- **Tirage de cartes de tarot** – tirages détaillés avec une explication claire des cartes et de leur symbolisme
+- **Tirages croisés** – plusieurs tirages combinés pour confirmer et affiner les réponses
+- **Clairvoyance et voyance intuitive** – perceptions sur les personnes, les situations et ce qui peut venir
+- **Ressentis** – ce qu'une personne ressent ou pense de vous ou d'une situation
+
+## 💬 Questions auxquelles je peux répondre
+- ❤️ **Amour et relations** – Va-t-il/elle revenir ? Cette relation est-elle faite pour moi ? Compatibilité, doutes, séparation
+- 💼 **Carrière et vie professionnelle** – changement d'emploi, promotion, décisions au travail
+- 📈 **Business et finances** – projets, partenariats, bon moment pour les décisions importantes
+- 🌿 **Santé et bien-être** – accompagnement personnel (ne remplace pas un avis médical)
+- 🌟 **Développement personnel et orientation de vie** – choix, blocages, nouveaux départs
+- 👪 **Famille et relations**
+
+## 🧭 Comment se déroule une consultation
+1. Envoyez votre question, votre prénom et votre date de naissance.
+2. Recevez une consultation personnalisée, par message, téléphone ou visioconférence.
+3. Obtenez des conseils clairs et des pistes de réflexion.
+
+## 🔍 Mots-clés
+voyance · clairvoyante · voyante · tarologue · voyance amour · voyance travail · voyance en ligne · guidance spirituelle · divination · voyante professionnelle France
+
+## 📩 Contact et réservation
+- 🌐 Site web : [votre lien]
+- 📧 E-mail : [votre e-mail]
+- 📱 Réseaux sociaux : [vos liens]
+
+> *Les consultations sont proposées à titre d'orientation et de divertissement. Elles ne remplacent pas un avis médical, juridique ou financier.*
