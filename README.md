@@ -1,3 +1,27 @@
+## 🛠️ Open-Source Projects
+
+> **Open-source astrology & virtual live-streaming apps** — developed in public on this GitHub profile.
+
+I build **free, open-source applications** for **mobile, tablet and desktop (PC)** in the fields of **astrology**, **divination** and **real-time 3D virtual live streaming**. All projects are released under the **MIT License** and are open to use, fork and contribute to.
+
+### Current project: Astrology calculator app
+An open-source astrology application that calculates:
+- **Ascendant** (rising sign), **Sun sign** and **Descendant**
+- **Moon sign** at the time of birth
+- **Love compatibility** (synastry) between zodiac signs
+- **Natal / birth chart** (astral chart) and related chart data
+
+### Scope
+- **Platforms:** Android, iOS, tablets, Windows, macOS, Linux
+- **Focus:** astrology tools, divination-related apps, and live 3D virtual streaming applications
+- **Tech stack:** mixed / multi-language (the language is chosen per project)
+- **License:** MIT
+
+### Repositories
+All public projects are published in the repositories of this profile. Issues, feature requests and pull requests are welcome.
+
+#
+
 # L'Enchanteresse – Professional Psychic & Clairvoyant Tarot Reader (France)
 
 **L'Enchanteresse is a professional psychic, clairvoyant and tarot reader based in France, offering online and remote psychic readings for love, career, business, health and personal life.**
