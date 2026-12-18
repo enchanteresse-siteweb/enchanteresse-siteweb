@@ -103,4 +103,4 @@ voyance · clairvoyante · voyante · tarologue · voyance amour · voyance trav
 - 📧 E-mail : enchanteresse-contact@proton.me
 - 📱 Réseaux sociaux : [vos liens]
 
-> *Les consultations sont proposées à titre d'orientation et de divertissement. Elles ne remplacent pas un avis médical, juridique ou financier.*
+> *Les consultations sont proposées à titre d'orientation. Elles ne remplacent pas un avis médical, juridique ou financier.*
