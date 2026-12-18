@@ -1,3 +1,5 @@
+https://github.com/enchanteresse-siteweb/about/enchanteresse-profile-hd.png
+
 ## 🛠️ Open-Source Projects
 
 > **Open-source astrology & virtual live-streaming apps** — developed in public on this GitHub profile.
