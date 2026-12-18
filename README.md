@@ -31,7 +31,7 @@ psychic reading · clairvoyant · fortune-teller · tarot reader · love psychic
 
 ## 📩 Contact & booking
 - 🌐 Website: [your link]
-- 📧 Email: [your email]
+- 📧 Email: [enchanteresse-contact@proton.me]
 - 📱 Social: [your links]
 
 > *Readings are provided for guidance. They do not replace medical, legal or financial advice.*
@@ -71,7 +71,7 @@ voyance · clairvoyante · voyante · tarologue · voyance amour · voyance trav
 
 ## 📩 Contact et réservation
 - 🌐 Site web : [votre lien]
-- 📧 E-mail : [votre e-mail]
+- 📧 E-mail : [enchanteresse-contact@proton.me]
 - 📱 Réseaux sociaux : [vos liens]
 
 > *Les consultations sont proposées à titre d'orientation et de divertissement. Elles ne remplacent pas un avis médical, juridique ou financier.*
