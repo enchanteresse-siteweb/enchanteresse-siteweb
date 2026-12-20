@@ -59,9 +59,9 @@ L'Enchanteresse is a professional fortune-teller and intuitive reader. She draws
 psychic reading · clairvoyant · fortune-teller · tarot reader · love psychic · career psychic · online psychic reading · spiritual guidance · divination · professional psychic France
 
 ## 📩 Contact & booking
-- 🌐 Website: https://enchanteresse-siteweb.github.io/home/
+- 🌐 Website: https://enchanteresse-siteweb.github.io/home/en.html
 - 📧 Email: enchanteresse-contact@proton.me
-- 📱 Social: [your links]
+- 📱 Social: https://www.tiktok.com/@elize_voyance
 
 > *Readings are provided for guidance. They do not replace medical, legal or financial advice.*
 >
@@ -99,8 +99,8 @@ L'Enchanteresse est une voyante et une médium intuitive professionnelle. Elle s
 voyance · clairvoyante · voyante · tarologue · voyance amour · voyance travail · voyance en ligne · guidance spirituelle · divination · voyante professionnelle France
 
 ## 📩 Contact et réservation
-- 🌐 Site web : https://enchanteresse-siteweb.github.io/home/
+- 🌐 Site web : https://enchanteresse-siteweb.github.io/home/index.html
 - 📧 E-mail : enchanteresse-contact@proton.me
-- 📱 Réseaux sociaux : [vos liens]
+- 📱 Réseaux sociaux : https://www.tiktok.com/@elize_voyance
 
 > *Les consultations sont proposées à titre d'orientation. Elles ne remplacent pas un avis médical, juridique ou financier.*
